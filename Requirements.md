@@ -1,5 +1,3 @@
-Welcome to the TGVCBot wiki!
-
 ## Requirements : 
 
 - ### NodeJS
