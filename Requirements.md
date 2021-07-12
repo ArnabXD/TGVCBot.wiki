@@ -5,7 +5,8 @@
   - #### Ubuntu
     ```bash
     curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
-    sudo apt-get install -y nodejs```
+    sudo apt-get install -y nodejs
+    ```
 
   - #### Windows
     
@@ -15,7 +16,8 @@
   
   - #### Ubuntu 
     ```bash
-    sudo apt-get install ffmpeg -y```
+    sudo apt-get install ffmpeg -y
+    ```
   
   - #### Windows
     
