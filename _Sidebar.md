@@ -1,2 +1,2 @@
-[Installing Requirements](./requirements)
-[Environment Variables](./requirements)
+- [Installing Requirements](./requirements)
+- [Environment Variables](./Environment-Variables)
