@@ -1,2 +1,5 @@
 - [Installing Requirements](./requirements)
+  - [NodeJS](./requirements#nodejs)
+  - [FFMPEG](./requirements#ffmpeg)
+  - [Yarn (Optional)](./requirements#yarn-optional)
 - [Environment Variables](./Environment-Variables)
