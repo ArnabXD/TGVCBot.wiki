@@ -23,5 +23,8 @@
     
     Download from https://www.gyan.dev/ffmpeg/builds and set path for FFMPEG so that FFMPEG can be accessed through command.
 
+- ### Youtube-DL
+  Check - http://ytdl-org.github.io/youtube-dl/download.html
+
 - ### Yarn (optional)
     https://yarnpkg.com/getting-started/install
