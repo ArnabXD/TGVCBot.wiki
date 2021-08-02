@@ -1,6 +1,5 @@
 - [Installing Requirements](./requirements)
   - [NodeJS](./Requirements#nodejs)
   - [FFMPEG](./Requirements#ffmpeg)
-  - [Youtube-DL](./Requirements#youtube-dl)
   - [Yarn (Optional)](./Requirements#yarn-optional)
 - [Environment Variables](./Environment-Variables)
